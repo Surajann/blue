@@ -9,9 +9,12 @@
             "version": "1.0.0",
             "configVersion": 35,
             "path": "presets/a",
-            "updatedAt": "2026-12-08T16:58:20Z",
+            "updatedAt": "2026-12-08T17:00:19Z",
             "wallpaper": "presets/a/wallpaper.png",
-            "banner": "presets/a/banner.jpg"
+            "banner": "presets/a/banner.jpg",
+            "screenshots": [
+                "presets/a/screenshots/1-2edf061b.png"
+            ]
         }
     ]
 }
