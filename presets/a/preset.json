@@ -3,13 +3,18 @@
     "name": "a",
     "author": "Surajann",
     "description": "",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "configVersion": 35,
     "config": "config.json",
     "screenshots": [
         "screenshots/1-2edf061b.png"
     ],
     "changelog": [
+        {
+            "version": "1.0.1",
+            "date": "2026-12-09",
+            "notes": "patch"
+        },
         {
             "version": "1.0.0",
             "date": "2026-12-08",

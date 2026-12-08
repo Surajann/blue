@@ -6,10 +6,10 @@
             "id": "a",
             "name": "a",
             "description": "",
-            "version": "1.0.0",
+            "version": "1.0.1",
             "configVersion": 35,
             "path": "presets/a",
-            "updatedAt": "2026-12-08T17:00:19Z",
+            "updatedAt": "2026-12-08T17:00:52Z",
             "wallpaper": "presets/a/wallpaper.png",
             "banner": "presets/a/banner.jpg",
             "screenshots": [
