@@ -1,0 +1,17 @@
+{
+    "schema": 1,
+    "author": "Surajann",
+    "presets": [
+        {
+            "id": "a",
+            "name": "a",
+            "description": "",
+            "version": "1.0.0",
+            "configVersion": 35,
+            "path": "presets/a",
+            "updatedAt": "2026-12-08T16:58:20Z",
+            "wallpaper": "presets/a/wallpaper.png",
+            "banner": "presets/a/banner.jpg"
+        }
+    ]
+}
